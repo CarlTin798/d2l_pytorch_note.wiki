@@ -36,7 +36,20 @@ win+r cmd nvidia-smi 确定CUDA版本为12.1
 
 1.Anaconda Powershell Prompt(miniconda3)中键入 jupyter notebook 
 
-2.打开数据处理小节 路径为：http://localhost:8888/notebooks/Downloads/d2l-zh-2.0.0/pytorch/chapter_preliminaries/ndarray.ipynb
+2.Datawhale课程任务
+
+Task02
+
+（1）数据处理 Path → http://localhost:8888/notebooks/Downloads/d2l-zh-2.0.0/pytorch/chapter_preliminaries/ndarray.ipynb
+
+（2）数据预处理 Path → http://localhost:8888/notebooks/Downloads/d2l-zh-2.0.0/pytorch/chapter_preliminaries/pandas.ipynb
+
+（3）线性代数 Path → http://localhost:8888/notebooks/Downloads/d2l-zh-2.0.0/pytorch/chapter_preliminaries/linear-algebra.ipynb
+
+（4）矩阵计算 Path → 与（3）相同
+
+（5）自动微分 Path → http://localhost:8888/notebooks/Downloads/d2l-zh-2.0.0/pytorch/chapter_preliminaries/autograd.ipynb
+
 
 3.为了加深印象，在idle中复现了一遍，代码如下
 
